@@ -1,0 +1,27 @@
+# --- PROTEÇÃO DO PRODUTO (O que fica oculto) ---
+SQL_MySQL/EBOOK/
+*.pdf
+
+# --- Arquivos de Sistema (Lixo) ---
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# --- Configurações do VS Code (Pessoais) ---
+.vscode/
+*.code-workspace
+
+# --- Arquivos de Ambiente/Senhas (Se houver) ---
+.env
+config.json
+*.log
+
+# --- Pastas de Build/Cache (Python ou outros) ---
+__pycache__/
+*.pyc
+venv/
+.ipynb_checkpoints/
+
+# --- Outros ---
+*.bak
+*.tmp
